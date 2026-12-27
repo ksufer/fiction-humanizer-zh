@@ -1,0 +1,4 @@
+interface:
+  display_name: "短剧与小说去 AI 味"
+  short_description: "创作、检查与改写中文短剧和小说，保留人物口吻、潜台词与情节"
+  default_prompt: "请用 $fiction-humanizer-zh 处理这段小说或短剧，保留人物口吻、原有情节和有意的留白。"
